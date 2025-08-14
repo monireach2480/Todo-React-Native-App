@@ -1,50 +1,93 @@
-# Welcome to your Expo app 👋
+# Todo App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A beautiful, modern cross-platform Todo application built with Expo, React Native, and Convex. Organize your tasks, track your progress, and enjoy a delightful user experience with light/dark themes, cloud sync, and more.
 
-## Get started
+## ✨ Features
 
-1. Install dependencies
+- 📝 Add, edit, complete, and delete todos
+- 📊 Progress stats and visual feedback
+- 🌗 Light & dark mode with instant switching
+- ☁️ Cloud sync powered by [Convex](https://convex.dev/)
+- 🎨 Custom gradients and smooth UI
+- ⚡ Fast, responsive, and mobile-first
+- 🔒 Reset all todos (Danger Zone)
+- 🔔 Preferences for notifications and auto-sync
 
-   ```bash
+## 📦 Tech Stack
+
+- [Expo](https://expo.dev/) + [React Native](https://reactnative.dev/)
+- [Convex](https://convex.dev/) for backend and real-time sync
+- [expo-router](https://expo.github.io/router/) for navigation
+- [@expo/vector-icons](https://docs.expo.dev/guides/icons/) for icons
+- [LinearGradient](https://docs.expo.dev/versions/latest/sdk/linear-gradient/) for gradients
+- TypeScript for type safety
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- [Node.js](https://nodejs.org/) >= 18
+- [Expo CLI](https://docs.expo.dev/get-started/installation/)
+- [Convex CLI](https://docs.convex.dev/cli/installation)
+
+### Installation
+
+1. **Clone the repo**
+   ```sh
+   git clone https://github.com/your-username/todo-app.git
+   cd todo-app
+   ```
+
+2. **Install dependencies**
+   ```sh
    npm install
    ```
 
-2. Start the app
+3. **Set up Convex**
+   - Create a [Convex project](https://docs.convex.dev/get-started/quickstart).
+   - Copy your Convex deployment URL to `.env.local`:
+     ```
+     EXPO_PUBLIC_CONVEX_URL="https://<your-convex-url>"
+     ```
 
-   ```bash
+4. **Start the development server**
+   ```sh
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+## 🛠️ Scripts
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- `npm run start` — Start Expo dev server
+- `npm run android` — Run on Android device/emulator
+- `npm run ios` — Run on iOS simulator
+- `npm run web` — Run in browser
+- `npm run lint` — Lint code
+- `npm run reset-project` — Reset project to blank state (see [`scripts/reset-project.js`](scripts/reset-project.js))
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## 📁 Project Structure
 
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```
+app/                # App screens and navigation
+components/         # Reusable UI components
+assets/             # Fonts, images, styles
+constants/          # App-wide constants
+hooks/              # Custom React hooks
+convex/             # Convex backend functions & schema
+scripts/            # Utility scripts
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## 🧑‍💻 Contributing
 
-## Learn more
+1. Fork the repo
+2. Create your feature branch (`git checkout -b feature/my-feature`)
+3. Commit your changes (`git commit -am 'Add feature'`)
+4. Push to the branch (`git push origin feature/my-feature`)
+5. Open a Pull Request
 
-To learn more about developing your project with Expo, look at the following resources:
+## 📄 License
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+MIT
 
-## Join the community
+---
 
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Made with ❤️ using [Expo](https://expo.dev/)
